@@ -1,0 +1,25 @@
+{
+  "id": 25165479,
+  "title": "Quartic Liouville signs in affine prime–almost-prime families",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.25165479",
+  "conceptdoi": "10.5281/zenodo.25165477",
+  "publication_date": "2026-12-13",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families_sources.zip",
+      "url": "https://zenodo.org/api/records/25165479/files/Quartic_Liouville_signs_in_affine_prime_almost_prime_families_sources.zip/content",
+      "size": 69535,
+      "checksum": "md5:b205168d373501a884ee4e0dfb2e8353",
+      "sha256": "ce74f6de958cec5f1b213619c7ef985630e17a4570ef2e4c68ab60d07d5b3142"
+    },
+    {
+      "filename": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+      "url": "https://zenodo.org/api/records/25165479/files/Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf/content",
+      "size": 396182,
+      "checksum": "md5:ed1bc770293d5c572658428c5c30a07b",
+      "sha256": "725f3aa8778ad9181051e0101cbab006277aa8be0c5fbb5773d9c5d3d4efe7cb"
+    }
+  ]
+}

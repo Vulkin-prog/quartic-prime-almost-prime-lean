@@ -1,0 +1,190 @@
+[
+  {
+    "env": "thm",
+    "source": "proof.tex",
+    "start": 121,
+    "end": 129,
+    "labels": [
+      "th:signs",
+      "eq:signs"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 2,
+    "number": "Theorem 1.1",
+    "sha256": "214ce1125153f92959713d23459f2dcc162bb82c2aed8490ae5b34dc1bbb9188"
+  },
+  {
+    "env": "thm",
+    "source": "proof.tex",
+    "start": 156,
+    "end": 171,
+    "labels": [
+      "th:count",
+      "eq:counts",
+      "eq:kappa"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:setup"
+    ],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 3,
+    "number": "Theorem 1.2",
+    "sha256": "0ffdfb25dd869ea8fc350fd67ca92d06b1ca089a5d4e844b2e9a042101694021"
+  },
+  {
+    "env": "lem",
+    "source": "proof.tex",
+    "start": 228,
+    "end": 234,
+    "labels": [
+      "lem:period"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 5,
+    "number": "Lemma 2.1",
+    "sha256": "25156033a8eaf94404af03fc3173fd8b48bf56bb809dbcbff62a02d394dee132"
+  },
+  {
+    "env": "cor",
+    "source": "proof.tex",
+    "start": 268,
+    "end": 270,
+    "labels": [
+      "cor:words"
+    ],
+    "caption": "",
+    "refs": [
+      "th:signs"
+    ],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 6,
+    "number": "Corollary 2.2",
+    "sha256": "833ff48fffa1e4e79d96160cfbf7e7af750e3f83a611fd46ca9bb70f9e5bd8af"
+  },
+  {
+    "env": "lem",
+    "source": "proof.tex",
+    "start": 301,
+    "end": 303,
+    "labels": [
+      "lem:end"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 6,
+    "number": "Lemma 3.1",
+    "sha256": "a781e287f9fb0f88e3f3f88a7a15b5bfc339ae746c7c57e81f8d2bf221a82b92"
+  },
+  {
+    "env": "lem",
+    "source": "proof.tex",
+    "start": 336,
+    "end": 344,
+    "labels": [
+      "lem:bv",
+      "eq:bv"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 7,
+    "number": "Lemma 3.2",
+    "sha256": "1c94917c47316179032a906f4745a729fd823fdc3faa213ecaf92b64cd34b5ee"
+  },
+  {
+    "env": "prop",
+    "source": "proof.tex",
+    "start": 401,
+    "end": 409,
+    "labels": [
+      "prop:sw",
+      "eq:sw"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:setup"
+    ],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 9,
+    "number": "Proposition 4.1",
+    "sha256": "2610f2c5918fcf5d08a841bafd206a64cb552e6fe651bc7080f265dbebe3989a"
+  },
+  {
+    "env": "prop",
+    "source": "proof.tex",
+    "start": 459,
+    "end": 465,
+    "labels": [
+      "prop:bal"
+    ],
+    "caption": "Variable switched coefficient",
+    "refs": [
+      "prop:sw",
+      "eq:sw"
+    ],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 10,
+    "number": "Proposition 4.2",
+    "sha256": "9ee8cfd5d25737597f7f121b6ad47597d7c43042bb458adb5c28f0dcf6d7cf2b"
+  },
+  {
+    "env": "thm",
+    "source": "proof.tex",
+    "start": 757,
+    "end": 781,
+    "labels": [
+      "th:profiles",
+      "eq:stability",
+      "eq:cap"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:functional",
+      "eq:stability"
+    ],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 17,
+    "number": "Theorem 7.1",
+    "sha256": "871db41d257ac825c959084ac3ef5c83c4ca46de19f365f86adb7fac8735f2ff"
+  },
+  {
+    "env": "cor",
+    "source": "proof.tex",
+    "start": 907,
+    "end": 909,
+    "labels": [
+      "cor:add"
+    ],
+    "caption": "",
+    "refs": [
+      "prop:bal"
+    ],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 20,
+    "number": "Corollary 8.1",
+    "sha256": "93882e34ade37f0d865d4c8cbf8bffe303ccf51f4a075612d4972fad0181bfb5"
+  },
+  {
+    "env": "prop",
+    "source": "variable.tex",
+    "start": 31,
+    "end": 39,
+    "labels": [
+      "prop:variable"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:weight"
+    ],
+    "pdf": "Quartic_Liouville_signs_in_affine_prime_almost_prime_families.pdf",
+    "page": 21,
+    "number": "Proposition 9.1",
+    "sha256": "0433281c8e37fea07026360bb5050883739929a5ff3c86f41ed68352a3f77c90"
+  }
+]
